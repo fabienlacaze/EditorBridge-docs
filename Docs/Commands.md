@@ -1,6 +1,6 @@
 # Commands
 
-46 commands, grouped by use. Every request has the same shape (see [Protocol](Protocol.md)); only `command` and `args` change.
+47 commands, grouped by use. Every request has the same shape (see [Protocol](Protocol.md)); only `command` and `args` change.
 
 Commands that need a permission are marked; see [Permissions](Permissions.md).
 
@@ -99,6 +99,20 @@ No arguments.
 ```json
 {"id": "1", "command": "unblock_build_rules", "args": {}}
 ```
+
+### `build_landscape_nanite`
+
+Rebuilds the Nanite mesh of the landscapes of the open level when it is out of date. Refused while the game is running in the editor.
+
+| Argument | Type | Required | Description |
+|---|---|---|---|
+| `force` | boolean | no | Rebuild every landscape, even those that are up to date. Default `false`. |
+
+```json
+{"id": "1", "command": "build_landscape_nanite", "args": {}}
+```
+
+Answer: `status` and `message`. The message gives the number of landscapes, and how many were out of date before and after.
 
 ## Editor state and saving
 

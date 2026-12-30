@@ -3,7 +3,7 @@
 **Let your AI assistant work inside the Unreal Editor.**
 
 Coding assistants such as Claude Code, Cursor or Codex can edit your C++, but they cannot press Compile, play the game or look
-at the screen. EditorBridge gives them those hands: 46 editor actions they can call themselves while they talk with you.
+at the screen. EditorBridge gives them those hands: 47 editor actions they can call themselves while they talk with you.
 
 ```mermaid
 flowchart LR
@@ -58,4 +58,6 @@ and is not included in packaged games.
 
 Unreal Engine 5.7, Windows 64-bit. For assistants: Python 3.9 or newer.
 
-Documentation: [Docs/README.md](Docs/README.md). Copyright (c) 2026 Fabien Lacaze, see `LICENSE.md`.
+Documentation: [Docs/README.md](Docs/README.md). Diagrams: [How it works](Docs/How-It-Works.md). Copyright (c) 2026 Fabien Lacaze, see `LICENSE.md`.
+
+Questions and problems: [open an issue](https://github.com/fabienlacaze/EditorBridge-docs/issues).
